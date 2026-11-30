@@ -36,8 +36,9 @@ Train the model over multiple epochs, tracking loss.
 
 ## PROGRAM
 
-### Name:  MADHUMITHA R
-### Register Number: 212224240082
+### Name: ROHITH S
+### Register Number: 212225240121
+
 
 
 ```python
